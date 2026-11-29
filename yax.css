@@ -37,6 +37,7 @@ tr:nth-of-type(even) { background-color: #F5FAFC }
 form {display: flex; flex-direction: column; flex-wrap: nowrap;}
 input {margin-bottom: .5em;}
 textarea {margin-bottom: .5em;}
+video {float: none ; margin: 1em;}
 
 @media (min-width: 600px) {
   form {display: grid; grid-template-columns: 6em 1fr; width: 60%; max-width: 30em; gap: 1em; ;}
